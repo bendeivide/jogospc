@@ -4,10 +4,19 @@ S3method(print,jogospc)
 export("%>%")
 export(classificacao)
 export(dwpois)
+export(medias)
 export(prevCBA)
 export(pwpois)
 export(qwpois)
 export(rwpois)
 importFrom(Rcpp,sourceCpp)
 importFrom(magrittr,"%>%")
+importFrom(stats,
+  dpois,
+  ppois,
+  qpois,
+  rpois
+)
+importFrom(tibble,as_tibble)
+importFrom(utils,capture.output)
 useDynLib(jogospc, .registration = TRUE)

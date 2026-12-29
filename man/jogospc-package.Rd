@@ -4,7 +4,7 @@
 \name{jogospc-package}
 \alias{jogospc}
 \alias{jogospc-package}
-\title{jogospc: What the Package Does (Title Case)}
+\title{jogospc: Previsao de Jogos de Pontos Corridos}
 \description{
 More about what it does (maybe more than one line) Use four spaces when indenting paragraphs within the Description.
 }
@@ -13,6 +13,17 @@ Useful links:
 \itemize{
   \item \url{https://github.com/bendeivide/jogospc}
   \item Report bugs at \url{https://github.com/bendeivide/jogospc/issues}
+}
+
+}
+\author{
+\strong{Maintainer}: Ben Deivide \email{ben.deivide@gmail.com} (\href{https://orcid.org/0000-0001-7019-8794}{ORCID})
+
+Authors:
+\itemize{
+  \item Ben Deivide \email{ben.deivide@gmail.com} (\href{https://orcid.org/0000-0001-7019-8794}{ORCID})
+  \item Luiz Ramos \email{luizramos@cefetmg.br} (\href{https://orcid.org/0009-0002-9499-946X}{ORCID})
+  \item Adilson Siqueira \email{adilson.siqueira@educacao.mg.gov.br}
 }
 
 }

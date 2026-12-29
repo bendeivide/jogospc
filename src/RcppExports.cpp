@@ -35,11 +35,12 @@ BEGIN_RCPP
 END_RCPP
 }
 // sim_cpp
-List sim_cpp(IntegerVector Rodada, CharacterVector Time1, CharacterVector Time2, IntegerVector GFM, IntegerVector GSM, IntegerVector GFV, IntegerVector GSV, int rodada_inicio, int n_partidas, int n_rodadas, double meanCBPfm, double meanCBPsm, double meanCBPfv, double meanCBPsv);
-RcppExport SEXP _jogospc_sim_cpp(SEXP RodadaSEXP, SEXP Time1SEXP, SEXP Time2SEXP, SEXP GFMSEXP, SEXP GSMSEXP, SEXP GFVSEXP, SEXP GSVSEXP, SEXP rodada_inicioSEXP, SEXP n_partidasSEXP, SEXP n_rodadasSEXP, SEXP meanCBPfmSEXP, SEXP meanCBPsmSEXP, SEXP meanCBPfvSEXP, SEXP meanCBPsvSEXP) {
+List sim_cpp(CharacterVector times, IntegerVector Rodada, CharacterVector Time1, CharacterVector Time2, IntegerVector GFM, IntegerVector GSM, IntegerVector GFV, IntegerVector GSV, int rodada_inicio, int n_partidas, int n_rodadas, double meanCBPfm, double meanCBPsm, double meanCBPfv, double meanCBPsv, int nsim, String CopaBR, String Lib, CharacterVector Sul, bool progresso, SEXP pb);
+RcppExport SEXP _jogospc_sim_cpp(SEXP timesSEXP, SEXP RodadaSEXP, SEXP Time1SEXP, SEXP Time2SEXP, SEXP GFMSEXP, SEXP GSMSEXP, SEXP GFVSEXP, SEXP GSVSEXP, SEXP rodada_inicioSEXP, SEXP n_partidasSEXP, SEXP n_rodadasSEXP, SEXP meanCBPfmSEXP, SEXP meanCBPsmSEXP, SEXP meanCBPfvSEXP, SEXP meanCBPsvSEXP, SEXP nsimSEXP, SEXP CopaBRSEXP, SEXP LibSEXP, SEXP SulSEXP, SEXP progressoSEXP, SEXP pbSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< CharacterVector >::type times(timesSEXP);
     Rcpp::traits::input_parameter< IntegerVector >::type Rodada(RodadaSEXP);
     Rcpp::traits::input_parameter< CharacterVector >::type Time1(Time1SEXP);
     Rcpp::traits::input_parameter< CharacterVector >::type Time2(Time2SEXP);
@@ -54,14 +55,20 @@ BEGIN_RCPP
     Rcpp::traits::input_parameter< double >::type meanCBPsm(meanCBPsmSEXP);
     Rcpp::traits::input_parameter< double >::type meanCBPfv(meanCBPfvSEXP);
     Rcpp::traits::input_parameter< double >::type meanCBPsv(meanCBPsvSEXP);
-    rcpp_result_gen = Rcpp::wrap(sim_cpp(Rodada, Time1, Time2, GFM, GSM, GFV, GSV, rodada_inicio, n_partidas, n_rodadas, meanCBPfm, meanCBPsm, meanCBPfv, meanCBPsv));
+    Rcpp::traits::input_parameter< int >::type nsim(nsimSEXP);
+    Rcpp::traits::input_parameter< String >::type CopaBR(CopaBRSEXP);
+    Rcpp::traits::input_parameter< String >::type Lib(LibSEXP);
+    Rcpp::traits::input_parameter< CharacterVector >::type Sul(SulSEXP);
+    Rcpp::traits::input_parameter< bool >::type progresso(progressoSEXP);
+    Rcpp::traits::input_parameter< SEXP >::type pb(pbSEXP);
+    rcpp_result_gen = Rcpp::wrap(sim_cpp(times, Rodada, Time1, Time2, GFM, GSM, GFV, GSV, rodada_inicio, n_partidas, n_rodadas, meanCBPfm, meanCBPsm, meanCBPfv, meanCBPsv, nsim, CopaBR, Lib, Sul, progresso, pb));
     return rcpp_result_gen;
 END_RCPP
 }
 
 static const R_CallMethodDef CallEntries[] = {
     {"_jogospc_loop_simulacao_cpp", (DL_FUNC) &_jogospc_loop_simulacao_cpp, 14},
-    {"_jogospc_sim_cpp", (DL_FUNC) &_jogospc_sim_cpp, 14},
+    {"_jogospc_sim_cpp", (DL_FUNC) &_jogospc_sim_cpp, 21},
     {NULL, NULL, 0}
 };
 

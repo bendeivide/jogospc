@@ -1,3 +1,33 @@
+#' Imprimir objeto jogospc
+#'
+#' Metodo de impressao (S3) para objetos da classe jogospc. Exibe o
+#' conteudo do objeto de acordo com o atributo output, que indica o tipo
+#' de saida a ser renderizada (por exemplo, tabelas do Campeonato
+#' Brasileiro).
+#'
+#' @param x Objeto da classe jogospc a ser impresso.
+#' @param ... Argumentos adicionais (nao utilizados atualmente).
+#'
+#' @return Invisivelmente, o proprio objeto x. A funcao e chamada
+#'   principalmente pelo efeito colateral de imprimir o conteudo no
+#'   console.
+#'
+#' @details
+#' O atributo output do objeto x determina qual funcao de saida sera
+#' utilizada. Atualmente, esta funcao esta implentada em `classificacao()`, em
+#' que um dos elementos e o resultado da classificacao no campeonato. Outros
+#' valores de output podem ser adicionados ao switch conforme novas saidas
+#' forem implementadas.
+#'
+#' @examples
+#' # Carregando o pacote
+#' library(jogospc)
+#' # Gerando a tabela da classificacao do CBA
+#' ## com linhas coloridas e legenda
+#' classificacao(cbfsa2026$resultados, 10)
+#'
+#' @importFrom utils capture.output
+#'
 #' @export
 print.jogospc <- function(x, ...) {
   aux <- attr(x, "output")

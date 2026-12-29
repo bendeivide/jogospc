@@ -5,7 +5,7 @@
 \alias{cbfsa2026}
 \title{Resultados do Campeonato Brasileiro Serie A - 2026}
 \format{
-Um tibble contendo o nome dos clubes, siglas, jogos, resultados e
+Tibble contendo o nome dos clubes, siglas, jogos, resultados e
 data de atualizacao
 }
 \usage{
@@ -13,6 +13,6 @@ cbfsa2026
 }
 \description{
 Resultados dos jogos do Campeonato Brasileiro Serie A, 2026, cuja atualizacao
-foi realizada ate o dia 28/10/2026
+foi realizada ate o dia 02/12/2026
 }
 \keyword{datasets}

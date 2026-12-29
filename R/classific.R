@@ -1,10 +1,20 @@
 #' Classificacao
 #'
-#' Essa funcao gera a classificacao da rodada, fiz isso para nao importar mais
-#' uma base de dados, podemos chamar como uma funcao independente.
+#' Funcao que gera a classificacao para uma referida rodada.
 #'
-#' @param bd df salvo no pacote
+#' @param bd df na base de dados do pacote (cbfsa2026, por exemplo).
 #' @param rodada rodada para gerar a classificacao.
+#'
+#' @details
+#' A base de dados do argumento `bd` esta nas bases de dados do pacote.
+#' Por exemplo, para usar a base de dados do campeonato brasileiro serie A
+#' de 2025 (`cbfsa2025`), e verificar a classificacao dos clubes na 21 rodada, basta usar
+#' `classificacao(bd = cbfsa2025$resultados, rodada = 21)`.
+#'
+#'@examples
+#' # Rodada 10 do campeonato brasileiro de 2026
+#' classificacao(bd = cbfsa2026$resultados, rodada = 10)
+#'
 #'
 #' @return a classificacao no inicio da rodada.
 #'

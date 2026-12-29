@@ -5,7 +5,7 @@ loop_simulacao_cpp <- function(nsim, data, rodada, n_partidas, n_rodadas, res, m
     .Call(`_jogospc_loop_simulacao_cpp`, nsim, data, rodada, n_partidas, n_rodadas, res, meanCBPfm, meanCBPsm, meanCBPfv, meanCBPsv, Lib, CopaBR, sim, progresso)
 }
 
-sim_cpp <- function(Rodada, Time1, Time2, GFM, GSM, GFV, GSV, rodada_inicio, n_partidas, n_rodadas, meanCBPfm, meanCBPsm, meanCBPfv, meanCBPsv) {
-    .Call(`_jogospc_sim_cpp`, Rodada, Time1, Time2, GFM, GSM, GFV, GSV, rodada_inicio, n_partidas, n_rodadas, meanCBPfm, meanCBPsm, meanCBPfv, meanCBPsv)
+sim_cpp <- function(times, Rodada, Time1, Time2, GFM, GSM, GFV, GSV, rodada_inicio, n_partidas, n_rodadas, meanCBPfm, meanCBPsm, meanCBPfv, meanCBPsv, nsim, CopaBR, Lib, Sul, progresso, pb) {
+    .Call(`_jogospc_sim_cpp`, times, Rodada, Time1, Time2, GFM, GSM, GFV, GSV, rodada_inicio, n_partidas, n_rodadas, meanCBPfm, meanCBPsm, meanCBPfv, meanCBPsv, nsim, CopaBR, Lib, Sul, progresso, pb)
 }
 

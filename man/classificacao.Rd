@@ -7,7 +7,7 @@
 classificacao(bd, rodada)
 }
 \arguments{
-\item{bd}{df salvo no pacote}
+\item{bd}{df na base de dados do pacote (cbfsa2026, por exemplo).}
 
 \item{rodada}{rodada para gerar a classificacao.}
 }
@@ -15,6 +15,17 @@ classificacao(bd, rodada)
 a classificacao no inicio da rodada.
 }
 \description{
-Essa funcao gera a classificacao da rodada, fiz isso para nao importar mais
-uma base de dados, podemos chamar como uma funcao independente.
+Funcao que gera a classificacao para uma referida rodada.
+}
+\details{
+A base de dados do argumento \code{bd} esta nas bases de dados do pacote.
+Por exemplo, para usar a base de dados do campeonato brasileiro serie A
+de 2025 (\code{cbfsa2025}), e verificar a classificacao dos clubes na 21 rodada, basta usar
+\code{classificacao(bd = cbfsa2025$resultados, rodada = 21)}.
+}
+\examples{
+# Rodada 10 do campeonato brasileiro de 2026
+classificacao(bd = cbfsa2026$resultados, rodada = 10)
+
+
 }

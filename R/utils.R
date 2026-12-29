@@ -1,8 +1,4 @@
-#' Funcao auxiliar para a simulacao
-#'
-#' @param x x
-#' @param escala vetor de tamanho 5.
-#'
+# Funcao auxiliar para a simulacao
 simaux <- function(x, escala){
   if (x < escala[1]) {
     res <- 0

@@ -110,6 +110,8 @@ pwpois <- function(q, lambda1, lambda2, lower.tail = TRUE, log.p = FALSE) {
 #' @examples
 #' qwpois(c(0.1, 0.25, 0.5, 0.75, 0.9), lambda1 = 2, lambda2 = 3)
 #'
+#' @importFrom stats dpois ppois qpois rpois
+#'
 #' @export
 qwpois <- function(p, lambda1, lambda2, lower.tail = TRUE, log.p = FALSE) {
 
