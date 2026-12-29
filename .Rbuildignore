@@ -7,3 +7,6 @@
 questionamentos
 bd.csv
 est_codigo.R
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
